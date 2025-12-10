@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Celestial - Menú Principal</title>
+    <!-- Carga de Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace a los archivos CSS -->
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="menu-styles.css"> <!-- Estilos específicos del menú -->
+</head>
+<body class="text-gray-800 bg-gray-50">
+
+    <!-- Navbar/Header (Replicado para la navegación, pero apuntando a la Home si existe) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo del Restaurante -->
+                <a href="inicio.html" class="text-3xl font-extrabold text-violet-700 font-['Playfair_Display']">Sabor Celestial</a>
+
+                <!-- Enlaces y botones de escritorio -->
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="inicio.html" class="text-gray-600 hover:text-violet-700 transition duration-150 font-medium">Inicio</a>
+                    <a href="#" class="text-violet-700 font-bold transition duration-150 font-medium">Menú</a>
+                    <button onclick="console.log('Iniciar Sesión')" class="bg-gray-100 text-violet-700 border border-violet-700 px-4 py-2 rounded-lg font-semibold hover:bg-violet-50 transition duration-150 shadow-md">Iniciar Sesión</button>
+                    <button onclick="console.log('Registro')" class="bg-violet-700 text-white px-4 py-2 rounded-lg font-semibold hover:bg-violet-800 transition duration-150 shadow-lg">Registro</button>
+                </div>
+
+                <!-- Botón de menú móvil (script al final del body) -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-violet-700 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-violet-500">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menú Móvil desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="inicio.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-violet-50 hover:text-violet-700">Inicio</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-violet-700 font-bold hover:bg-violet-50 hover:text-violet-700">Menú</a>
+                <button onclick="console.log('Iniciar Sesión')" class="w-full text-left bg-gray-100 text-violet-700 border border-violet-700 px-3 py-2 rounded-md font-semibold mt-2">Iniciar Sesión</button>
+                <button onclick="console.log('Registro')" class="w-full text-left bg-violet-700 text-white px-3 py-2 rounded-md font-semibold">Registro</button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- BANNER DE MENÚ -->
+    <header class="menu-banner py-16 text-center text-white">
+        <h1 class="text-5xl sm:text-7xl font-bold mb-4 font-['Playfair_Display'] text-shadow-custom">
+            Nuestro Menú de Sabores Únicos
+        </h1>
+        <p class="text-xl text-gray-200">
+            Una selección cuidadosamente curada de platos tradicionales y modernos.
+        </p>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL DEL MENÚ -->
+    <section id="menu-sections" class="py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- TÍTULOS DE NAVEGACIÓN (Opcional: puedes usar estos para saltar a secciones) -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <a href="#entradas" class="menu-nav-btn">Entradas</a>
+                <a href="#platos-fuertes" class="menu-nav-btn">Platos Fuertes</a>
+                <a href="#postres" class="menu-nav-btn">Postres</a>
+                <a href="#bebidas" class="menu-nav-btn">Bebidas</a>
+            </div>
+
+            <!-- 1. SECCIÓN DE ENTRADAS -->
+            <h2 id="entradas" class="section-title text-violet-700">Entradas Exquisitas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-12 mb-16">
+                
+                <!-- Plato 1: Ceviche Clásico -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Ceviche Clásico</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$18.99</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Pescado blanco marinado en leche de tigre con cilantro, cebolla morada, cancha y choclo. (GF)</p>
+                    <button onclick="console.log('Añadir Ceviche')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+                <!-- Plato 2: Anticuchos de Corazón -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Anticuchos de Corazón</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$14.50</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Brochetas de corazón de res marinado en ají panca, acompañado de papa dorada y choclo.</p>
+                    <button onclick="console.log('Añadir Anticuchos')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+                <!-- Plato 3: Causa Limeña de Cangrejo -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Causa Limeña de Cangrejo</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$16.75</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Puré de papa amarilla sazonado con limón y ají amarillo, relleno con carne de cangrejo.</p>
+                    <button onclick="console.log('Añadir Causa')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+                
+                <!-- Plato 4: Tamalitos Verdes -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Tamalitos Verdes</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$10.00</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Masa suave de maíz y cilantro, envuelta en hoja de plátano, con salsa criolla.</p>
+                    <button onclick="console.log('Añadir Tamalitos')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+            </div> <!-- Fin de Entradas -->
+
+            <!-- 2. SECCIÓN DE PLATOS FUERTES -->
+            <h2 id="platos-fuertes" class="section-title text-violet-700">Platos Fuertes Memorables</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-12 mb-16">
+                
+                <!-- Plato 5: Pescado a la Plancha -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Pescado a la Plancha</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$25.99</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Filete de corvina al grill, servido sobre puré de yuca y salsa de maracuyá agridulce. (GF)</p>
+                    <button onclick="console.log('Añadir Pescado')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+                <!-- Plato 6: Ají de Gallina Clásico -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Ají de Gallina Clásico</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$19.99</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Pechuga de pollo deshilachada en crema de ají amarillo, pan y nueces. Acompañado de arroz.</p>
+                    <button onclick="console.log('Añadir Ají de Gallina')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+                
+            </div> <!-- Fin de Platos Fuertes -->
+
+            <!-- 3. SECCIÓN DE POSTRES -->
+            <h2 id="postres" class="section-title text-violet-700">Finales Dulces</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-12 mb-16">
+                
+                <!-- Plato 7: Suspiro a la Limeña -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Suspiro a la Limeña</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$8.00</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Delicioso manjar blanco de yemas y leche con merengue de oporto y canela.</p>
+                    <button onclick="console.log('Añadir Suspiro')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+                <!-- Plato 8: Picarones con Miel -->
+                <div class="menu-item">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="text-2xl font-bold text-gray-900 font-['Playfair_Display']">Picarones con Miel</h3>
+                        <span class="text-2xl font-extrabold text-violet-700">$7.50</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Rosquitas fritas de camote y zapallo, bañadas en miel de chancaca especiada.</p>
+                    <button onclick="console.log('Añadir Picarones')" class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 transition duration-150 shadow">Añadir al Pedido</button>
+                </div>
+
+            </div> <!-- Fin de Postres -->
+        </div>
+    </section>
+
+    <!-- Pie de Página (Footer) -->
+    <footer class="bg-gray-900 text-white p-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <p>&copy; 2024 Sabor Celestial. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script básico para alternar el menú móvil -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Script para smooth scroll en la navegación del menú
+            document.querySelectorAll('.menu-nav-btn').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

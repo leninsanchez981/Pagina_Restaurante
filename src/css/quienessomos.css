@@ -1,0 +1,30 @@
+/* 
+ * Estilos específicos para la página Quiénes Somos.
+ * Cargado después de styles.css.
+ */
+
+/* =======================================
+ * BANNER DE QUIÉNES SOMOS
+ * ======================================= */
+.about-banner {
+    /* Imagen de placeholder para el banner de Quiénes Somos */
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    ), 
+    url('https://placehold.co/1920x400/374151/ffffff?text=Nuestra+Filosofía');
+
+    background-size: cover;
+    background-position: center;
+    min-height: 40vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Sombra de texto para mejorar legibilidad */
+.text-shadow-custom {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}

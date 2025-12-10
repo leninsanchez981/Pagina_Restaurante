@@ -1,0 +1,78 @@
+/* 
+ * Estilos Específicos para la página del Menú.
+ * Deben cargarse DESPUÉS de styles.css para asegurar la consistencia.
+ */
+
+/* =======================================
+   BANNER DEL MENÚ
+   ======================================= */
+.menu-banner {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('https://placehold.co/1920x400/1F2937/ffffff?text=Menú+Principal');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 400px; /* Ajusta si lo necesitas */
+}
+
+
+
+/* =======================================
+   TITULOS DE SECCIONES (Entradas, Postres, etc.)
+   ======================================= */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem; 
+    font-weight: 700;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 4px solid var(--color-primary);
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+
+
+/* =======================================
+   BOTONES DE NAVEGACIÓN INTERNA
+   (Versión CSS puro sin Tailwind)
+   ======================================= */
+.menu-nav-btn {
+    padding: 0.5rem 1.25rem;          /* px-5 py-2 */
+    border-radius: 999px;             /* rounded-full */
+    font-weight: 600;                 /* font-semibold */
+    color: #6d28d9;                   /* text-violet-700 */
+    background-color: #ede9fe;        /* bg-violet-100 */
+    cursor: pointer;
+    border: none;
+    transition: 
+        background-color 150ms ease,
+        box-shadow 150ms ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15); /* shadow-md */
+}
+
+.menu-nav-btn:hover {
+    background-color: #ddd6fe;        /* hover:bg-violet-200 */
+}
+
+
+
+/* =======================================
+   ITEMS DEL MENÚ (CSS puro)
+   ======================================= */
+.menu-item {
+    border-bottom: 1px solid #e5e7eb; /* border-gray-200 */
+    padding-bottom: 1.25rem;          /* pb-5 */
+}
+
+
+
+/* =======================================
+   FOOTER
+   ======================================= */
+.bg-gray-900 {
+    background-color: #1F2937;
+}

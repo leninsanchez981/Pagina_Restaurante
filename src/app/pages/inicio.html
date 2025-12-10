@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Celestial - Inicio</title>
+    <!-- Carga de Tailwind CSS (CDN) para clases de utilidad rápidas -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace a nuestro archivo CSS personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar/Header (Menú de Navegación) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo del Restaurante -->
+                <a href="inicio.html" class="text-3xl font-extrabold text-violet-700 font-['Playfair_Display']">Sabor Celestial</a>
+
+                <!-- Enlaces y botones de escritorio -->
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="inicio.html" class="text-violet-700 font-bold transition duration-150 font-medium">Inicio</a>
+                    <a href="menu.html" class="text-gray-600 hover:text-violet-700 transition duration-150 font-medium">Menú</a>
+                    <a href="quienes-somos.html" class="text-gray-600 hover:text-violet-700 transition duration-150 font-medium">Quiénes Somos</a>
+                    <button onclick="console.log('Iniciar Sesión')" class="bg-gray-100 text-violet-700 border border-violet-700 px-4 py-2 rounded-lg font-semibold hover:bg-violet-50 transition duration-150 shadow-md">Iniciar Sesión</button>
+                    <button onclick="console.log('Registro')" class="bg-violet-700 text-white px-4 py-2 rounded-lg font-semibold hover:bg-violet-800 transition duration-150 shadow-lg">Registro</button>
+                </div>
+
+                <!-- Botón de menú móvil -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-violet-700 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-violet-500">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menú Móvil desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="inicio.html" class="block px-3 py-2 rounded-md text-base font-medium text-violet-700 font-bold hover:bg-violet-50 hover:text-violet-700">Inicio</a>
+                <a href="menu.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-violet-50 hover:text-violet-700">Menú</a>
+                <a href="quienes-somos.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-violet-50 hover:text-violet-700">Quiénes Somos</a>
+                <button onclick="console.log('Iniciar Sesión')" class="w-full text-left bg-gray-100 text-violet-700 border border-violet-700 px-3 py-2 rounded-md font-semibold mt-2">Iniciar Sesión</button>
+                <button onclick="console.log('Registro')" class="w-full text-left bg-violet-700 text-white px-3 py-2 rounded-md font-semibold">Registro</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de INICIO (Header Principal con Imagen de Fondo) -->
+    <header id="inicio" class="header-bg text-center">
+        <div class="p-4 sm:p-8 bg-black bg-opacity-40 rounded-xl shadow-2xl max-w-4xl mx-auto">
+            <h1 class="text-5xl sm:text-7xl font-bold text-white mb-4 font-['Playfair_Display'] text-shadow-custom">
+                Un Viaje Culinario Inolvidable
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-200 mb-8 text-shadow-custom">
+                Donde la tradición se encuentra con la innovación. Descubre el verdadero sabor.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <!-- BOTÓN 1: Explorar el Menú -->
+                <a href="menu.html" class="inline-block bg-yellow-400 text-gray-900 font-extrabold py-3 px-8 rounded-full text-lg shadow-xl hover:bg-yellow-500 transition duration-300 transform hover:scale-105">
+                    Explorar el Menú
+                </a>
+                <!-- BOTÓN 2: Conocer la Historia -->
+                <a href="quienes-somos.html" class="inline-block bg-transparent border-2 border-white text-white font-extrabold py-3 px-8 rounded-full text-lg shadow-xl hover:bg-white hover:text-gray-900 transition duration-300 transform hover:scale-105">
+                    Conocer la Historia
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Pie de Página (Footer) - Básico -->
+    <footer class="bg-gray-900 text-white p-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <p>&copy; 2024 Sabor Celestial. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script básico para alternar el menú móvil -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
